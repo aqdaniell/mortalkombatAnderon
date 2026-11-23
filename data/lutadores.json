@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Carlos Stryker",
+    "reino": "Terra",
+    "nivel_poder": 87
+  },
+  {
+    "id": 2,
+    "nome": "Ruggero Sindel",
+    "reino": "Outworld",
+    "nivel_poder": 92
+  },
+  {
+    "id": 3,
+    "nome": "Larissa Scorpion",
+    "reino": "Hades",
+    "nivel_poder": 95
+  }
+]
