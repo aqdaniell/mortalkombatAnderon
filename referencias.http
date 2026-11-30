@@ -1,0 +1,44 @@
+
+### Listar todos os lutadores
+GET http://localhost:3000/lutadores/lutadores
+
+### Filtrar por poder mínimo
+GET http://localhost:3000/lutadores/lutadores?poderMin=80
+
+### Buscar o campeão
+GET http://localhost:3000/lutadores/campeao
+
+### Buscar lutador pelo ID
+GET http://localhost:3000/lutadores/1
+
+### Fazer uma previsão
+POST http://localhost:3000/previsoes
+Content-Type: application/json
+
+{
+  "lutadores": [1, 2]
+}
+
+###
+POST http://localhost:3000/lutadores
+Content-Type: application/json
+
+{
+  "nome": "Jonny Cage",
+  "reino": "Terra",
+  "nivel_poder": 67
+}
+
+
+### Atualizar lutador
+PUT http://localhost:3000/lutadores/1
+Content-Type: application/json
+
+{
+  "nome": "Gabriel Dolenga",
+  "reino": "Boom Bar",
+  "nivel_poder": 100
+}
+
+### Deletar lutador
+DELETE http://localhost:3000/lutadores/1
