@@ -1,15 +1,23 @@
 
 ### Listar todos os lutadores
-GET http://localhost:3000/lutadores/lutadores
+GET http://localhost:3000/lutadores
+
+###
 
 ### Filtrar por poder mínimo
-GET http://localhost:3000/lutadores/lutadores?poderMin=80
+GET http://localhost:3000/lutadores?poderMin=80
+
+###
 
 ### Buscar o campeão
 GET http://localhost:3000/lutadores/campeao
 
+###
+
 ### Buscar lutador pelo ID
-GET http://localhost:3000/lutadores/1
+GET http://localhost:3000/lutadores/2
+
+###
 
 ### Fazer uma previsão
 POST http://localhost:3000/previsoes
@@ -20,6 +28,8 @@ Content-Type: application/json
 }
 
 ###
+
+### Cadastrar lutador
 POST http://localhost:3000/lutadores
 Content-Type: application/json
 
@@ -29,6 +39,7 @@ Content-Type: application/json
   "nivel_poder": 67
 }
 
+###
 
 ### Atualizar lutador
 PUT http://localhost:3000/lutadores/1
@@ -40,5 +51,10 @@ Content-Type: application/json
   "nivel_poder": 100
 }
 
+###
+
 ### Deletar lutador
 DELETE http://localhost:3000/lutadores/1
+
+###
+GET http://localhost:3000/teste/campeao
